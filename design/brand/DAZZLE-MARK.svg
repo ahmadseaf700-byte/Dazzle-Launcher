@@ -11,9 +11,8 @@
   <path d="M256 48 420 142 402 336 256 464 110 336 92 142 256 48Z" fill="none" stroke="url(#edge)" stroke-width="22" opacity=".4" filter="url(#glow)"/>
   <path d="M256 62 399 144 380 334 256 450 132 334 113 144 256 62Z" fill="#0A1226" fill-opacity=".16" stroke="url(#edge)" stroke-width="12" stroke-linejoin="round"/>
   <path d="m256 82 111 64-111 46-111-46 111-64Z" fill="url(#top)"/>
-  <path d="m145 146 111 46-124 142- -?" fill="none"/>
+  <path d="m145 146 111 46-124 142Z" fill="url(#left)" opacity=".88"/>
   <path d="m367 146 13 188-124-142 111-46Z" fill="url(#right)" opacity=".94"/>
   <path d="m132 334 124-142v258L132 334Z" fill="url(#left)"/>
   <path d="m256 192 124 142-124 116V192Z" fill="url(#right)"/>
-  <path d="m145 146 111 46-124 142- -?" fill="none"/>
 </svg>
